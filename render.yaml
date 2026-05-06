@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: ma2-app
+    name: janna-ma2-localmarketplace
     env: node
     plan: free
     buildCommand: "npm install"
