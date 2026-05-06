@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Spiral Notebook (A4)",
+    "price": 120,
+    "category": "School Supplies",
+    "description": "80 pages for daily note-taking.",
+    "seller": "National Bookstore",
+    "postedDate": "2024-03-01",
+    "premiumProducts": false
+  },
+  {
+    "name": "Ballpoint Pens (Pack of 10)",
+    "price": 150,
+    "category": "School Supplies",
+    "description": "Smooth writing with long-lasting ink.",
+    "seller": "National Bookstore",
+    "postedDate": "2024-03-05",
+    "premiumProducts": false
+  },
+  {
+    "name": "Scientific Calculator",
+    "price": 850,
+    "category": "Electronics",
+    "description": "Essential for math and engineering.",
+    "seller": "National Bookstore",
+    "postedDate": "2024-03-10",
+    "premiumProducts": false
+  },
+  {
+    "name": "Digital Drawing Tablet",
+    "price": 999,
+    "category": "Electronics",
+    "description": "Entry-level tablet for digital art.",
+    "seller": "Tech Store",
+    "postedDate": "2024-03-12",
+    "premiumProducts": true
+  },
+  {
+    "name": "Clear Book (Long)",
+    "price": 180,
+    "priceDiscount": 150,
+    "category": "Organization",
+    "description": "20 sheets for document storage.",
+    "seller": "National Bookstore",
+    "postedDate": "2024-03-15",
+    "premiumProducts": false
+  },
+  {
+    "name": "Sticky Notes (Set of 5)",
+    "price": 95,
+    "priceDiscount": 80,
+    "category": "Organization",
+    "description": "Colorful notes for quick reminders.",
+    "seller": "Office Warehouse",
+    "postedDate": "2024-03-18",
+    "premiumProducts": false
+  },
+  {
+    "name": "Highlighters (Pack of 6)",
+    "price": 210,
+    "priceDiscount": 190,
+    "category": "School Supplies",
+    "description": "Bright markers for important notes.",
+    "seller": "National Bookstore",
+    "postedDate": "2024-03-20",
+    "premiumProducts": false
+  },
+  {
+    "name": "Geometry Set",
+    "price": 140,
+    "priceDiscount": 120,
+    "category": "School Supplies",
+    "description": "Complete set with compass and ruler.",
+    "seller": "National Bookstore",
+    "postedDate": "2024-03-22",
+    "premiumProducts": false
+  },
+  {
+    "name": "Glue Stick (3-Pack)",
+    "price": 130,
+    "priceDiscount": 100,
+    "category": "School Supplies",
+    "description": "Strong adhesive for school projects.",
+    "seller": "National Bookstore",
+    "postedDate": "2024-03-24",
+    "premiumProducts": false
+  }
+]
